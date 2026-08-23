@@ -2,7 +2,7 @@ import subprocess
 import re
 
 def get_wifi_profiles():
-    """دریافت لیست پروفایل‌های ذخیره شده"""
+
     try:
         result = subprocess.run(
             ['netsh', 'wlan', 'show', 'profiles'],
@@ -14,7 +14,7 @@ def get_wifi_profiles():
         return []
 
 def get_wifi_password(profile_name):
-    """دریافت رمز WiFi برای یک پروفایل خاص"""
+
     try:
         result = subprocess.run(
             ['netsh', 'wlan', 'show', 'profile', f'name={profile_name}', 'key=clear'],
@@ -26,7 +26,7 @@ def get_wifi_password(profile_name):
         return None
 
 def show_all_wifi_passwords():
-    """نمایش تمام رمزهای ذخیره شده"""
+
     profiles = get_wifi_profiles()
     
     print("=" * 50)
@@ -40,7 +40,7 @@ def show_all_wifi_passwords():
             print(f"   🔑 pass: {password}")
             print("-" * 30)
         else:
-            print(f"🔹 SSID: {profile} (بدون رمز ذخیره شده)")
+            print(f"🔹 SSID: {profile} (Saved without password)")
             print("-" * 30)
 
 if __name__ == "__main__":
