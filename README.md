@@ -57,7 +57,7 @@
 git clone https://github.com/Mr-B1nary/Find-old-wifi-pass.git
 ```
 ```bash
-cd Find-old-wifi-pass
+cd Find-old-wifi-password
 ```
 ```bash
 python Find-Old-wifi-password.py
