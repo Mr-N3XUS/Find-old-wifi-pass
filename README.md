@@ -52,7 +52,7 @@
 ---
 ### 🚀 How to Run
 ```bash
-git clone https://github.com/Mr-B1nary/Find-old-wifi-pass.git
+git clone https://github.com/Mr-B1nary/Find-old-wifi-password.git
 ```
 ```bash
 cd Find-old-wifi-password
