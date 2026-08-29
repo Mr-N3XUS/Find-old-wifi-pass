@@ -30,14 +30,14 @@ def show_all_wifi_passwords():
     profiles = get_wifi_profiles()
     
     print("=" * 50)
-    print("📡 wifi list you was connected and password")
+    print(" wifi list you was connected and password")
     print("=" * 50)
     
     for profile in profiles:
         password = get_wifi_password(profile)
         if password:
-            print(f"🔹 SSID: {profile}")
-            print(f"   🔑 pass: {password}")
+            print(f" SSID: {profile}")
+            print(f"    pass: {password}")
             print("-" * 30)
         else:
             print(f"🔹 SSID: {profile} (Saved without password)")
