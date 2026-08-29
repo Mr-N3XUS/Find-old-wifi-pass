@@ -13,11 +13,9 @@
 
 ---
 
-## 🌐 LIVE DEMO
 
-> **Note:** This is a command-line tool, not a web application.
 
----
+
 
 ## 📖 ABOUT
 
